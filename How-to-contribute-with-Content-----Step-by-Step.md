@@ -3,7 +3,7 @@ Here is the description of step by step how to contribute with content for the P
 
 ### Convert text to HTML:
 This website let you input text and it will convert to HTML:
-  *[word to html](http://wordtohtml.net/)
+  * [word to html](http://wordtohtml.net/)
 
 
 ###  1. Go to https://github.com/PCMDI/pcmdi.github.io and on the top right corner click on "Fork" 
