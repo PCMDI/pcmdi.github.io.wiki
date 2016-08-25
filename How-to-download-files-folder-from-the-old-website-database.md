@@ -10,6 +10,7 @@
 * Downloading a file: 
 
  `scp username@remotehost:path/inside/the/server/file.txt  path/on/your/computer`
-*Downloading a folder:
+
+* Downloading a folder:
 
  `scp -r username@remotehost:path/inside/the/server/file.txt  path/on/your/computer`
