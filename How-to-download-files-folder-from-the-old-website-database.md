@@ -5,7 +5,7 @@
 * Have account/permission to access the database 
 
 ## Instructions 
-* in order to download a file or folder from the server type the following command on your terminal(do not ssh to the server):
+* In order to download a file or folder from the server type the following command on your terminal(do not ssh to the server):
 
 * Downloading a file: 
 
